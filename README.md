@@ -11,3 +11,9 @@ Compara lo facturado con lo autorizado y con las tarifas del convenio, y propone
 - Para usarla con cuentas reales, pida antes la autorización de su empresa.
 
 Aquí solo se publica la página. No suba a este repositorio, que es público, facturas, historias clínicas ni tarifarios.
+
+## Opciones y ayuda
+
+- **Opciones** enciende o apaga cada revisión. Lo que esté apagado no se busca, y el resultado lo avisa.
+- Si aparece una franja amarilla, pulse **Ver qué falta**: cada punto trae un botón para ir a corregirlo.
+- **Ayuda** explica el uso en cinco pasos.
