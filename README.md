@@ -5,7 +5,7 @@ Abrir: https://algorcreationstudio-spec.github.io/auditoria-medica-web/
 Compara lo facturado con lo autorizado y con las tarifas del convenio, y propone glosas. Funciona en Edge o Chrome recientes, sin instalar nada.
 
 - Los archivos se leen solo en la memoria del navegador. La página tiene bloqueadas las conexiones de red (`connect-src 'none'`).
-- En el equipo solo guarda el tema y el nombre del revisor.
+- En el equipo solo guarda el tema, el nombre del revisor y las opciones.
 - Para seguir otro día, use **Guardar avance** y después **Abrir avance**. Si cierra la pestaña sin guardar, se pierde la revisión. El archivo contiene datos de la cuenta: cuídelo.
 - Versión inicial, probada solo con datos ficticios. El resultado es preliminar: un auditor debe revisar cada glosa.
 - Para usarla con cuentas reales, pida antes la autorización de su empresa.
